@@ -13,4 +13,3 @@ class Solution:
             result[i]*=suffix
             suffix*=nums[i]
         return result
-
